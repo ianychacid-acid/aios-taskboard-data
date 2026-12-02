@@ -1,0 +1,386 @@
+{
+ "generated_at": "2026-12-02T08:44:04+08:00",
+ "sessions": [
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "working",
+   "reason": "prompt",
+   "since": "2026-12-02T08:44:04+08:00",
+   "updated_at": "2026-12-02T08:44:04+08:00",
+   "session_id": "local_ac32fb65-c837-4084-8ddb-a650a060394b"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "needs_you",
+   "reason": "permission",
+   "since": "2026-12-02T08:39:51+08:00",
+   "updated_at": "2026-12-02T08:39:51+08:00"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T04:46:37+08:00",
+   "updated_at": "2026-12-02T04:46:37+08:00",
+   "session_id": "local_e4e69cb1-c987-45da-82f4-b1ec01051e4b"
+  },
+  {
+   "project": "進階課程學習管理平台",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T03:18:32+08:00",
+   "updated_at": "2026-12-02T03:18:32+08:00"
+  },
+  {
+   "project": "進階課程學習管理平台",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T03:18:26+08:00",
+   "updated_at": "2026-12-02T03:18:26+08:00"
+  },
+  {
+   "project": "進階課程學習管理平台",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T03:18:20+08:00",
+   "updated_at": "2026-12-02T03:18:20+08:00",
+   "session_id": "local_1687e3de-19a9-4cab-aaf2-4cf8b32f6246"
+  },
+  {
+   "project": "智慧健身資料中心",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T02:52:47+08:00",
+   "updated_at": "2026-12-02T02:52:47+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:37:04+08:00",
+   "updated_at": "2026-12-02T01:37:04+08:00"
+  },
+  {
+   "project": "Optical Lab 專案",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:27+08:00",
+   "updated_at": "2026-12-02T01:31:27+08:00",
+   "session_id": "local_a2e1dbbb-56f6-49f7-9a53-2b06fb80f2e8"
+  },
+  {
+   "project": "科展統計作圖工具",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:25+08:00",
+   "updated_at": "2026-12-02T01:31:25+08:00",
+   "session_id": "local_56bed1f8-5edd-4ac0-b3cc-8b3ce0f05e0d"
+  },
+  {
+   "project": "資優班鐘點費計算器_GAS",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:23+08:00",
+   "updated_at": "2026-12-02T01:31:23+08:00",
+   "session_id": "local_a0911033-49ae-484f-99a1-467806a8cc1f"
+  },
+  {
+   "project": "科展摘要寫作特訓班",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:21+08:00",
+   "updated_at": "2026-12-02T01:31:21+08:00"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:21+08:00",
+   "updated_at": "2026-12-02T01:31:21+08:00",
+   "session_id": "local_89571e9b-a60a-4434-a50b-8e7bc6b4fff0"
+  },
+  {
+   "project": "科展摘要寫作特訓班",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:19+08:00",
+   "updated_at": "2026-12-02T01:31:19+08:00"
+  },
+  {
+   "project": "天氣通勤網頁重構專案",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:19+08:00",
+   "updated_at": "2026-12-02T01:31:19+08:00"
+  },
+  {
+   "project": "vibe science AI",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:15+08:00",
+   "updated_at": "2026-12-02T01:31:15+08:00"
+  },
+  {
+   "project": "元寶老爸版Zipgrade",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:14+08:00",
+   "updated_at": "2026-12-02T01:31:14+08:00"
+  },
+  {
+   "project": "天氣通勤網頁重構專案",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:12+08:00",
+   "updated_at": "2026-12-02T01:31:12+08:00"
+  },
+  {
+   "project": "vibe science AI",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:10+08:00",
+   "updated_at": "2026-12-02T01:31:10+08:00",
+   "session_id": "local_07ae1c35-7946-41b2-af4c-cd6f4483e824"
+  },
+  {
+   "project": "元寶老爸版Zipgrade",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:07+08:00",
+   "updated_at": "2026-12-02T01:31:07+08:00",
+   "session_id": "local_206df7d8-0ff1-428e-b882-98bf6a30d0a7"
+  },
+  {
+   "project": "天氣通勤網頁重構專案",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:31:04+08:00",
+   "updated_at": "2026-12-02T01:31:04+08:00",
+   "session_id": "local_2c920703-3a9f-4328-b2c9-aa0470ba95d5"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:26:37+08:00",
+   "updated_at": "2026-12-02T01:26:37+08:00"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T01:25:39+08:00",
+   "updated_at": "2026-12-02T01:25:39+08:00"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-02T00:51:06+08:00",
+   "updated_at": "2026-12-02T00:51:06+08:00"
+  },
+  {
+   "project": "智慧健身資料中心",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T23:34:24+08:00",
+   "updated_at": "2026-12-01T23:34:24+08:00"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T22:59:32+08:00",
+   "updated_at": "2026-12-01T22:59:32+08:00"
+  },
+  {
+   "project": "智慧健身資料中心",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T22:44:10+08:00",
+   "updated_at": "2026-12-01T22:44:10+08:00"
+  },
+  {
+   "project": "智慧健身資料中心",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T22:37:47+08:00",
+   "updated_at": "2026-12-01T22:37:47+08:00"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T22:28:41+08:00",
+   "updated_at": "2026-12-01T22:28:41+08:00"
+  },
+  {
+   "project": "天氣通勤網頁重構專案",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T21:53:46+08:00",
+   "updated_at": "2026-12-01T21:53:46+08:00"
+  },
+  {
+   "project": "進階課程學習管理平台",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-01T21:23:42+08:00",
+   "updated_at": "2026-12-01T21:23:42+08:00"
+  }
+ ],
+ "launchers": [
+  {
+   "launcher": "AIOS 雲端備份",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T08:27:42+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "進階課程學習管理平台",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T03:17:36+08:00",
+   "session_id": "local_1687e3de-19a9-4cab-aaf2-4cf8b32f6246"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "進階課程學習管理平台",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T03:06:36+08:00",
+   "session_id": "local_1687e3de-19a9-4cab-aaf2-4cf8b32f6246"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "智慧健身資料中心",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T02:52:17+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "智慧健身資料中心",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T01:38:34+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T01:34:26+08:00",
+   "session_id": "local_e4e69cb1-c987-45da-82f4-b1ec01051e4b"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "智慧健身資料中心",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T01:26:02+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T01:22:55+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "智慧健身資料中心",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T01:12:57+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "智慧健身資料中心",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T01:03:34+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "Yuan Personal AI Operating System",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T00:56:42+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "智慧健身資料中心",
+   "event": "fail",
+   "exit_code": 7,
+   "updated_at": "2026-12-02T00:56:27+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T00:53:33+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "其他",
+   "event": "fail",
+   "exit_code": 7,
+   "updated_at": "2026-12-02T00:50:32+08:00"
+  },
+  {
+   "launcher": "launch_cursor_task.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T00:25:14+08:00",
+   "session_id": "local_e4e69cb1-c987-45da-82f4-b1ec01051e4b"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "其他",
+   "event": "fail",
+   "exit_code": 7,
+   "updated_at": "2026-12-02T00:19:44+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T00:19:21+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "Yuan Personal AI Operating System",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T00:18:19+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "進階課程學習管理平台",
+   "event": "fail",
+   "exit_code": 4,
+   "updated_at": "2026-12-02T00:07:43+08:00"
+  },
+  {
+   "launcher": "launch_cursor_readonly_task.py",
+   "project": "智慧健身資料中心",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-02T00:01:53+08:00",
+   "session_id": "local_11f71f46-96e6-4e2b-9a6e-09a3c43cc2d7"
+  }
+ ]
+}
