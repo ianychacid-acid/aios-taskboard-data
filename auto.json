@@ -1,0 +1,280 @@
+{
+ "generated_at": "2026-12-19T22:14:52+08:00",
+ "sessions": [
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T22:13:00+08:00",
+   "updated_at": "2026-12-19T22:13:00+08:00"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T22:12:17+08:00",
+   "updated_at": "2026-12-19T22:12:17+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T22:08:05+08:00",
+   "updated_at": "2026-12-19T22:08:05+08:00"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T21:43:51+08:00",
+   "updated_at": "2026-12-19T21:43:51+08:00",
+   "session_id": "local_cb16610d-f95b-4667-9a69-7ec7316a1483"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T21:39:15+08:00",
+   "updated_at": "2026-12-19T21:39:15+08:00"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T21:33:45+08:00",
+   "updated_at": "2026-12-19T21:33:45+08:00",
+   "session_id": "local_79f9dcf0-1f58-401d-bf4a-1e56e2a23f5a"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T21:33:19+08:00",
+   "updated_at": "2026-12-19T21:33:19+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T21:25:50+08:00",
+   "updated_at": "2026-12-19T21:25:50+08:00",
+   "session_id": "local_121868bd-f6ed-4b3e-ab1a-616be2fc8b1f"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T21:25:41+08:00",
+   "updated_at": "2026-12-19T21:25:41+08:00"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T20:15:39+08:00",
+   "updated_at": "2026-12-19T20:15:39+08:00"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T20:15:03+08:00",
+   "updated_at": "2026-12-19T20:15:03+08:00"
+  },
+  {
+   "project": "課堂錄影系統",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T18:39:22+08:00",
+   "updated_at": "2026-12-19T18:39:22+08:00"
+  },
+  {
+   "project": "元寶老爸版Zipgrade",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T18:38:34+08:00",
+   "updated_at": "2026-12-19T18:38:34+08:00",
+   "session_id": "local_206df7d8-0ff1-428e-b882-98bf6a30d0a7"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T18:37:26+08:00",
+   "updated_at": "2026-12-19T18:37:26+08:00",
+   "session_id": "local_2b6ba33b-3016-4519-b0e9-7ce0545b0728"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T18:33:21+08:00",
+   "updated_at": "2026-12-19T18:33:21+08:00",
+   "session_id": "local_052991a4-00b3-411e-8a51-8715dbef7a18"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-19T16:00:00+08:00",
+   "updated_at": "2026-12-19T16:00:00+08:00"
+  }
+ ],
+ "launchers": [
+  {
+   "launcher": "launch_cursor_readonly_stream.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T22:12:02+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "其他",
+   "event": "start",
+   "exit_code": null,
+   "updated_at": "2026-12-19T22:08:12+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T20:22:08+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "launch_cursor_readonly_stream.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T20:15:58+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:58:10+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:48:27+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:32:16+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:30:22+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:23:18+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:19:50+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:13:27+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T19:09:59+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "教材編輯區",
+   "event": "fail",
+   "exit_code": 4,
+   "updated_at": "2026-12-19T18:58:24+08:00",
+   "session_id": "local_79c3f395-1b2f-4927-945c-07db32cd70d5"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T18:50:59+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T18:50:07+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T18:43:24+08:00"
+  },
+  {
+   "launcher": "launch_cursor_readonly_stream.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T18:41:07+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T17:24:48+08:00",
+   "session_id": "local_4f5550e2-9ba0-4115-855e-8b5cc2f148d7"
+  },
+  {
+   "launcher": "AIOS 雲端備份",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T14:28:47+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "其他",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-19T14:08:26+08:00"
+  }
+ ]
+}
