@@ -1,0 +1,317 @@
+{
+ "generated_at": "2026-12-24T15:31:03+08:00",
+ "sessions": [
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T15:31:02+08:00",
+   "updated_at": "2026-12-24T15:31:02+08:00",
+   "session_id": "local_72db8cc4-21f9-4242-bbe6-6aa841c80707"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T15:12:16+08:00",
+   "updated_at": "2026-12-24T15:12:16+08:00"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T14:26:55+08:00",
+   "updated_at": "2026-12-24T14:26:55+08:00",
+   "session_id": "local_34d330c3-c96a-4c63-8fb1-4cfc62029563"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T14:22:21+08:00",
+   "updated_at": "2026-12-24T14:22:21+08:00",
+   "session_id": "local_0d6e9c9a-803b-4e05-b6f6-874f5fc5853c"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:50:28+08:00",
+   "updated_at": "2026-12-24T13:50:28+08:00",
+   "session_id": "local_0f8467fc-a4a2-4d0e-81d2-f2dff6d199a8"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:46:34+08:00",
+   "updated_at": "2026-12-24T13:46:34+08:00",
+   "session_id": "local_fbfd1d54-56f1-40e5-9e7d-12a7a663f747"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:43:10+08:00",
+   "updated_at": "2026-12-24T13:43:10+08:00"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:42:53+08:00",
+   "updated_at": "2026-12-24T13:42:53+08:00"
+  },
+  {
+   "project": "線上評量系統",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:40:51+08:00",
+   "updated_at": "2026-12-24T13:40:51+08:00",
+   "session_id": "local_f26ea441-0463-4f4b-93e7-d47cc2fcd508"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:37:17+08:00",
+   "updated_at": "2026-12-24T13:37:17+08:00"
+  },
+  {
+   "project": "勇者打怪題庫遊戲",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T13:02:46+08:00",
+   "updated_at": "2026-12-24T13:02:46+08:00",
+   "session_id": "local_3050f6c5-cf0d-43e9-bc71-de04d95f1d64"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T12:44:50+08:00",
+   "updated_at": "2026-12-24T12:44:50+08:00"
+  },
+  {
+   "project": "教材編輯區",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T12:19:16+08:00",
+   "updated_at": "2026-12-24T12:19:16+08:00",
+   "session_id": "local_5ed8a422-30af-4034-908a-336ab89e19b7"
+  },
+  {
+   "project": "線上評量系統",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T12:11:27+08:00",
+   "updated_at": "2026-12-24T12:11:27+08:00"
+  },
+  {
+   "project": "進階課程學習管理平台",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T11:50:03+08:00",
+   "updated_at": "2026-12-24T11:50:03+08:00",
+   "session_id": "local_a00d9e98-6b3d-425c-9eb4-74a8d9de627a"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T11:49:12+08:00",
+   "updated_at": "2026-12-24T11:49:12+08:00"
+  },
+  {
+   "project": "進階課程學習管理平台",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T11:47:09+08:00",
+   "updated_at": "2026-12-24T11:47:09+08:00"
+  },
+  {
+   "project": "元寶老爸版Plickers",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T11:46:41+08:00",
+   "updated_at": "2026-12-24T11:46:41+08:00",
+   "session_id": "local_83c7c91f-fb60-4b6a-b8c1-fb21795134c0"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T11:25:45+08:00",
+   "updated_at": "2026-12-24T11:25:45+08:00"
+  },
+  {
+   "project": "Yuan Personal AI Operating System",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T09:51:23+08:00",
+   "updated_at": "2026-12-24T09:51:23+08:00"
+  },
+  {
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "state": "idle",
+   "reason": "stop",
+   "since": "2026-12-24T09:50:34+08:00",
+   "updated_at": "2026-12-24T09:50:34+08:00"
+  }
+ ],
+ "launchers": [
+  {
+   "launcher": "launch_cursor_review.py",
+   "project": "教材編輯區",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T14:21:50+08:00",
+   "session_id": "local_0d6e9c9a-803b-4e05-b6f6-874f5fc5853c"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "教材編輯區",
+   "event": "fail",
+   "exit_code": 4,
+   "updated_at": "2026-12-24T14:03:34+08:00",
+   "session_id": "local_0d6e9c9a-803b-4e05-b6f6-874f5fc5853c"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "線上評量系統",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T13:19:57+08:00",
+   "session_id": "local_f26ea441-0463-4f4b-93e7-d47cc2fcd508"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "線上評量系統",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T13:08:57+08:00",
+   "session_id": "local_f26ea441-0463-4f4b-93e7-d47cc2fcd508"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "元寶老爸版Plickers",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T13:03:46+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "線上評量系統",
+   "event": "fail",
+   "exit_code": 4,
+   "updated_at": "2026-12-24T12:50:55+08:00",
+   "session_id": "local_f26ea441-0463-4f4b-93e7-d47cc2fcd508"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "_BLIND_GAME_R49",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T12:38:41+08:00",
+   "session_id": "local_3050f6c5-cf0d-43e9-bc71-de04d95f1d64"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "_BLIND_GAME_R49",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T12:37:17+08:00",
+   "session_id": "local_3050f6c5-cf0d-43e9-bc71-de04d95f1d64"
+  },
+  {
+   "launcher": "launch_cursor_task.py",
+   "project": "_BLIND_GAME_R49",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T12:36:16+08:00",
+   "session_id": "local_3050f6c5-cf0d-43e9-bc71-de04d95f1d64"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "Yuan Personal AI Operating System",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T12:33:42+08:00"
+  },
+  {
+   "launcher": "launch_cursor_review.py",
+   "project": "元寶老爸版Plickers",
+   "event": "fail",
+   "exit_code": 1,
+   "updated_at": "2026-12-24T11:00:46+08:00",
+   "session_id": "local_83c7c91f-fb60-4b6a-b8c1-fb21795134c0"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T10:53:05+08:00"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "元寶老爸版Plickers",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T10:50:07+08:00",
+   "session_id": "local_83c7c91f-fb60-4b6a-b8c1-fb21795134c0"
+  },
+  {
+   "launcher": "launch_cursor_review.py",
+   "project": "元寶老爸版Plickers",
+   "event": "fail",
+   "exit_code": 1,
+   "updated_at": "2026-12-24T10:38:08+08:00",
+   "session_id": "local_83c7c91f-fb60-4b6a-b8c1-fb21795134c0"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "元寶老爸版Plickers",
+   "event": "fail",
+   "exit_code": 1,
+   "updated_at": "2026-12-24T10:30:09+08:00",
+   "session_id": "local_83c7c91f-fb60-4b6a-b8c1-fb21795134c0"
+  },
+  {
+   "launcher": "launch_agy_task.py",
+   "project": "元寶老爸版Plickers",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T10:22:49+08:00",
+   "session_id": "local_83c7c91f-fb60-4b6a-b8c1-fb21795134c0"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-24T10:08:51+08:00"
+  },
+  {
+   "launcher": "AIOS 雲端備份",
+   "project": "其他",
+   "event": "start",
+   "exit_code": null,
+   "updated_at": "2026-12-24T09:07:53+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "智慧班級經營系統_多教師_V1_20261012",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-23T16:29:52+08:00"
+  },
+  {
+   "launcher": "launch_codex_file_task.py",
+   "project": "進階課程學習管理平台",
+   "event": "success",
+   "exit_code": 0,
+   "updated_at": "2026-12-23T16:26:40+08:00"
+  }
+ ]
+}

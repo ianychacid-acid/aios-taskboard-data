@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "source": "agy_usage",
+ "checked_at": "2026-12-24T15:28:42+08:00",
+ "thresholds": {
+  "five_hour": 80,
+  "weekly": 85
+ },
+ "groups": [
+  {
+   "group": "Gemini Models",
+   "key": "gemini",
+   "buckets": [
+    {
+     "id": "gemini-weekly",
+     "window": "weekly",
+     "used_percent": 88.3,
+     "resets_at": "2026-12-29T19:38:58+08:00"
+    },
+    {
+     "id": "gemini-5h",
+     "window": "5h",
+     "used_percent": 0.0,
+     "resets_at": "2026-12-24T20:00:52+08:00"
+    }
+   ]
+  },
+  {
+   "group": "Claude and GPT models",
+   "key": "claude_gpt",
+   "buckets": [
+    {
+     "id": "3p-weekly",
+     "window": "weekly",
+     "used_percent": 0.0,
+     "resets_at": null
+    },
+    {
+     "id": "3p-5h",
+     "window": "5h",
+     "used_percent": 0.0,
+     "resets_at": null
+    }
+   ]
+  }
+ ]
+}

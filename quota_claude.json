@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "source": "app_get_usage",
+ "checked_at": "2026-12-24T15:12:10+08:00",
+ "five_hour": {
+  "used_percent": 0,
+  "resets_at": null
+ },
+ "weekly_all": {
+  "used_percent": 82,
+  "resets_at": "2026-12-25T16:00:00+08:00"
+ },
+ "weekly_models": [
+  {
+   "model": "Fable",
+   "used_percent": 0,
+   "resets_at": "2026-12-25T16:00:00+08:00"
+  }
+ ],
+ "extra_usage": {
+  "enabled": true,
+  "used_percent": null
+ },
+ "thresholds": {
+  "weekly": 90
+ }
+}
