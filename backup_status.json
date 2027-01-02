@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "last_success": "2027-01-02T12:30:01+08:00",
+ "last_attempt": "2027-01-02T12:30:01+08:00",
+ "last_result": "success",
+ "last_files": 239243,
+ "consecutive_failures": 0,
+ "yellow_hours": 26,
+ "alert_hours": 36,
+ "alert_consecutive_failures": 2,
+ "updated_at": "2027-01-02T14:29:25+08:00",
+ "running": false,
+ "running_since": null,
+ "last_secs": 7164.0,
+ "timeout_hours": 12
+}

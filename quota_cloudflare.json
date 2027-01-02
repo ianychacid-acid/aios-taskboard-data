@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "source": "cloudflare_graphql",
+ "checked_at": "2027-01-03T00:12:56+08:00",
+ "day_utc": "2027-01-02",
+ "resets_at": "2027-01-03T08:00:00+08:00",
+ "metrics": [
+  {
+   "key": "workers_requests",
+   "label": "Workers 請求",
+   "used": 0,
+   "limit": 100000,
+   "used_percent": 0.0
+  },
+  {
+   "key": "d1_rows_read",
+   "label": "D1 讀取列",
+   "used": 0,
+   "limit": 5000000,
+   "used_percent": 0.0
+  },
+  {
+   "key": "d1_rows_written",
+   "label": "D1 寫入列",
+   "used": 0,
+   "limit": 100000,
+   "used_percent": 0.0
+  },
+  {
+   "key": "d1_storage",
+   "label": "D1 儲存",
+   "used": 462848,
+   "limit": 5368709120,
+   "used_percent": 0.0
+  }
+ ],
+ "thresholds": {
+  "notify": 70
+ }
+}

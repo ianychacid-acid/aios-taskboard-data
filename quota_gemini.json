@@ -1,0 +1,58 @@
+{
+ "ok": true,
+ "checked_at": "2027-01-03T00:12:54+08:00",
+ "month": "2027-01",
+ "month_usd": 0.3161,
+ "today_usd": 0.0,
+ "sources": [
+  {
+   "id": "exam",
+   "name": "線上評量（出卷）",
+   "ok": true,
+   "state": "ok",
+   "month_usd": 0.3161,
+   "today_usd": 0.0,
+   "calls": 12,
+   "cap_usd": 10.0,
+   "last_used": "2027-01-01",
+   "checked_at": "2027-01-03T00:12:54+08:00"
+  },
+  {
+   "id": "hero-image",
+   "name": "遊戲生圖",
+   "ok": true,
+   "state": "no_use",
+   "month_usd": 0.0,
+   "today_usd": 0.0,
+   "calls": 0,
+   "images": 0,
+   "checked_at": "2027-01-03T00:12:54+08:00"
+  },
+  {
+   "id": "subtitles",
+   "name": "課堂字幕",
+   "ok": true,
+   "state": "no_use",
+   "month_usd": 0.0,
+   "today_usd": 0.0,
+   "calls": 0,
+   "cap_usd": 9.0909,
+   "checked_at": "2027-01-03T00:12:54+08:00"
+  },
+  {
+   "id": "flash",
+   "name": "Flash 派工程式",
+   "ok": true,
+   "state": "no_use",
+   "month_usd": 0.0,
+   "today_usd": 0.0,
+   "calls": 0,
+   "checked_at": "2027-01-03T00:12:54+08:00"
+  }
+ ],
+ "not_included": [
+  "科展摘要（還沒記帳）",
+  "Omni-Reader（在瀏覽器裡用，沒記帳）",
+  "音樂試作與其他零星工具"
+ ]
+}

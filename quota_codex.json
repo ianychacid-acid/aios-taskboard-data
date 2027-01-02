@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "source": "app_server",
+ "checked_at": "2027-01-03T00:21:13+08:00",
+ "five_hour": {
+  "used_percent": 12.0,
+  "window_minutes": 300,
+  "resets_at": "2027-01-03T03:49:21+08:00",
+  "assumed_reset": false
+ },
+ "weekly": {
+  "used_percent": 2.0,
+  "window_minutes": 10080,
+  "resets_at": "2027-01-09T22:49:21+08:00",
+  "assumed_reset": false
+ },
+ "limit_reached": false,
+ "thresholds": {
+  "five_hour": 80,
+  "weekly": 85
+ }
+}

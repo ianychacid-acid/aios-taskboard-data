@@ -1,0 +1,11 @@
+{
+ "ok": true,
+ "source": "agyresets.com",
+ "checked_at": "2027-01-02T20:41:26+08:00",
+ "scheduled_for": null,
+ "latest_at": "2027-01-01T22:48:43Z",
+ "avg_interval_days": 10.7,
+ "models": [
+  "Gemini"
+ ]
+}
